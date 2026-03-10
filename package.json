@@ -1,0 +1,28 @@
+{
+  "name": "playwright-test-framework",
+  "version": "1.0.0",
+  "description": "A test automation framework for a web application with Search and Map features.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test src/tests/ui",
+    "test:api": "playwright test src/tests/api",
+    "test:integration": "playwright test src/tests/integration",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "axios": "^1.13.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "ts-node": "^10.0.0",
+    "typescript": "^4.0.0"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
